@@ -1,0 +1,13 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "addin",
+    "id": "8c1f4a52-6d3e-4b7a-9f20-3e5b71d0c9a4",
+    "author": "Núria Cahner",
+    "description": {
+        "": "Trajectories From Cylinders: one tagged line per screw / k-wire cylinder (base centre to base centre), ready for the Osteotomy Planner's Sync. PSI > Implant."
+    },
+    "version": "0.1.0",
+    "runOnStartup": true,
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}
